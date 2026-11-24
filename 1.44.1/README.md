@@ -20,10 +20,6 @@
 > Contains a bug fix affecting JDFixer and BeatSaverUpdater.  
 > Also reverted [commit 9393197](https://github.com/Kylemc1413/SongCore/commit/93931975999f4d86f085b5945422eab36461522d)
 
-### SquatToBegin
-> Built from [kinsi55/BeatSaber_SquatToBegin/tree/a566aa0](https://github.com/kinsi55/BeatSaber_SquatToBegin/tree/a566aa0d5726b6249ea31faa498ee51b04775151)  
-> Also merged fix for [issue 3](https://github.com/kinsi55/BeatSaber_SquatToBegin/issues/3)
-
 ### BeatSaberPlus ChatRequest
 > Built from [iza-ttv/BeatSaberPlus/tree/123899d](https://github.com/iza-ttv/BeatSaberPlus/tree/123899db63aaa3fc8bb927adf4f7cd69a3b30e54)  
 > Added an experimental "round-robin" queue option, and [some bugfixes](https://github.com/hardcpp/BeatSaberPlus/pull/45).  
@@ -38,8 +34,9 @@
 - [NoteTweaks](https://git.gay/TheBlackParrot/BS_NoteTweaks/releases)
 - [PlaylistManager](https://github.com/nalulululuna/PlaylistManager/releases) <sub>(requires BeatSaberPlaylistsLib)</sub>
 - [ScoreSaber](https://github.com/ScoreSaber/pc-mod/releases)
-- [ScorePercentage](https://github.com/qe201020335/ScorePercentage)
-- [SongPlayHistory](https://github.com/qe201020335/SongPlayHistory)
+- [ScorePercentage](https://github.com/qe201020335/ScorePercentage/releases)
+- [SongPlayHistory](https://github.com/qe201020335/SongPlayHistory/releases)
+- [SquatToBegin](https://github.com/kinsi55/BeatSaber_SquatToBegin/releases)
 - [Vivify](https://github.com/Aeroluna/Vivify/releases)
 - [Wipbot](https://github.com/Danielduel/wipbot/releases)
 - [TheBlackParrot's plugin binaries](https://github.com/TheBlackParrot/stream_resource_dump/tree/main/beat_saber_stuff/custom_plugin_binaries/1.44.1)
