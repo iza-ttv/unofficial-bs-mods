@@ -9,11 +9,6 @@
 
 ### MappingExtensions
 > Built from [Kuurama/MappingExtensions/tree/eabb719](https://github.com/Kuurama/MappingExtensions/tree/eabb719374c763c768955e90259e451c37e553f3)  
-> Use with NoodleExtensions below or newer! Might have bugs but it seems to work.
-
-### NoodleExtensions
-> Built from [nicoco007/Heck/tree/7f5e725](https://github.com/nicoco007/Heck/tree/7f5e725381befc9eeb1a696c7e9a88e94ba33a88)  
-> This has a fix for compatibility with MappingExtensions, SongPlayHistory, ScorePercentage, etc.
 
 ### SongCore
 > Built from [Kylemc1413/SongCore/tree/0a8d216](https://github.com/Kylemc1413/SongCore/tree/0a8d216afc821ae61c826d051909410dd5f3712f)  
@@ -29,7 +24,7 @@
 - [BeatLeader](https://github.com/BeatLeader/beatleader-mod/releases)
 - [BeatSaberPlus](https://github.com/hardcpp/BeatSaberPlus/releases)
 - [BeatSaberTheater](https://github.com/BeatSaberTheater/BeatSaberTheater/releases) <sub>(Cinema alternative)</sub>
-- [Heck/Chroma](https://github.com/Aeroluna/Heck/releases) <sub>(requires CustomJSONData and LookupID)</sub>
+- [Heck/Chroma/Noodle](https://github.com/Aeroluna/Heck/releases) <sub>(requires [CustomJSONData](https://github.com/Aeroluna/CustomJSONData/releases))</sub>
 - [Naluluna mods](https://nalulululuna.fanbox.cc) <sub>(paid)</sub>
 - [NoteTweaks](https://git.gay/TheBlackParrot/BS_NoteTweaks/releases)
 - [PlaylistManager](https://github.com/nalulululuna/PlaylistManager/releases) <sub>(requires BeatSaberPlaylistsLib)</sub>
