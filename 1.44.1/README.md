@@ -27,7 +27,7 @@
 - [Heck/Chroma/Noodle](https://github.com/Aeroluna/Heck/releases) <sub>(requires [CustomJSONData](https://github.com/Aeroluna/CustomJSONData/releases))</sub>
 - [Naluluna mods](https://nalulululuna.fanbox.cc) <sub>(paid)</sub>
 - [NoteTweaks](https://git.gay/TheBlackParrot/BS_NoteTweaks/releases)
-- [PlaylistManager](https://github.com/nalulululuna/PlaylistManager/releases) <sub>(requires BeatSaberPlaylistsLib)</sub>
+- [PlaylistManager](https://github.com/nalulululuna/PlaylistManager/releases) <sub>(requires [BeatSaberPlaylistsLib](https://beatmods.com/mods/176), [BeatSaverSharp](https://github.com/TheBlackParrot/BeatSaverSharper/releases))</sub>
 - [ScoreSaber](https://github.com/ScoreSaber/pc-mod/releases)
 - [ScorePercentage](https://github.com/qe201020335/ScorePercentage/releases)
 - [SongPlayHistory](https://github.com/qe201020335/SongPlayHistory/releases)
